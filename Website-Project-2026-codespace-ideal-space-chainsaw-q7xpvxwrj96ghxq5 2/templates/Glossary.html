@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Glossary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        body { 
+            background-image: url("static/render.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        
+        .research-box {
+            max-width: 1000px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.923);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #e2e8f0;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+
+        .glossary-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .glossary-table th,
+        .glossary-table td {
+            padding: 12px;
+            text-align: left;
+            color:#ffffff;
+        }
+
+        .glossary-table th:first-child,
+        .glossary-table td:first-child {
+            border-right: 2px solid white;
+            width: 30%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="/Glossary" class="active">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+    <div class="research-box">
+        <h1>Glossary</h1>
+<table class="glossary-table">
+    <tr>
+        <th>Word</th>
+        <th>Definition</th>
+    </tr>
+    <tr>
+        <hr>
+        <td>Security Advisory</td>
+        <td>A security advisory is an official public notice from a vendor or cybersecurity agency that alerts users to a security vulnerability or active threat and provides specific steps, patches, or workarounds to fix or mitigate the risk.</td>
+    </tr>
+    <tr>
+        <td>Ethos</td>
+        <td>Persuasion based on the speaker's authority, trustworthiness, and expertise.</td>
+    </tr>
+    <tr>
+        <td>Pathos</td>
+        <td>Persuasion that appeals to the audience's feelings, fears, empathy, or sense of urgency.</td>
+    </tr>
+    <tr>
+        <td>Logos</td>
+        <td>Persuasion grounded in facts, statistics, clear reasoning, and actionable steps.</td>
+    </tr>
+    <tr>
+        <td>Cyber Hygiene</td>
+        <td>Practices and habits that help maintain the security and integrity of digital systems and data.</td>
+    </tr>
+    <tr>
+        <td>Rhetorical Strategies</td>
+        <td>Techniques used to persuade or inform an audience, often through ethos, pathos, and logos.</td>
+    </tr>
+</table>
+    </div>
+</body>
+</html>

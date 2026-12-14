@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+<style>
+        body { 
+            background-image: url("static/cool.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .research-box {
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.923);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #e2e8f0;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography" class="active">Bibliography</a>
+            <a href="/Glossary">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+
+<body>
+    <div class="research-box">
+    <h1>Bibliography</h1>
+    <h2 style="color:#ffffff;"><i>Hillen, A. (2024). Exploring artificial intelligence tool use in a nonprofit workplace. Journal of Business and Technical Communication, 38(3), 213-224. </i></h2>
+    <p style="color: #ffffff;">This journal is written by Hillen, who discusses how artificial intelligence can be used as a tool in a nonprofit workplace. Throughout this study, Hilen explores the limitations of artificial intelligence, the possibilities of artificial intelligence, and how artificial intelligence will play a role in the technical communications field in the future. Hillen’s journal is relevant to the journal because it also talks about establishing ethos, which is a key part in effectively rebuilding user trust.</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Morris, C. J. (2025). Introduction to special issue: Technical communication in/against security logics. Journal of Technical Writing and Communication, 56(1), 3–10. https://doi.org/10.1177/00472816251384902</i></h2>
+    <p style="color: #ffffff;">This journal is written by Morris, who begins to talk about security logics and how they are utilized to support many institutions, and how it broadens the role of technical communicators. In addition, security logic is used by technical communicators and writers in order to present and define a threat. Morris’ research is relevant to my topic because Morris talks about how special issues invite scholars and practitioners to develop strategies to design communication that are both effective and humane during a crisis. </p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Deptula, A., Thompson Hunter, P., & Johnson-Sheehan, R. (2025). Rhetorics of authenticity: Ethics, ethos and artificial intelligence. Journal of Business and Technical Communication, 39(1), 51-74.</i></h2>
+    <p style="color: #ffffff;">Deptula’s research explores whether or not Artificial Intelligence can be considered authentic and what rhetoric actually make-up authenticity. Furthermore, this is relevant to my topic because it describes the conflict between using pathos and ethos when writers rely on emotional appeals to reassure users rather than grounding their factual claims. Being able to balance out these two is what effectively builds user trust in a security advisory. </p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Getto, G., Kelley, S., & Vance, B. (2025). How to write with GenAI: A framework for using generative AI to automate writing tasks in technical communication. Journal of Technical Writing and Communication, 56(2), 111–144. https://doi.org/10.1177/00472816251332208</i></h2>
+    <p style="color: #ffffff;">Getto’s research highlights a framework for how to use GenAI in technical writing, and then
+goes on to discuss further about technical communication and writing. Getto provides a table that
+has instructions on how to appropriately make GenAI do tasks. However Getto goes into detail 
+about the use of GenAI, his research is relevant to my topic because it establishes how 
+trustworthy communication comes from humans rather than GenAI.</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Williams, M. F. (2026). Canon to code: Rhetorical rulemaking for generative AI content audits and governance. Journal of Technical Writing and Communication, 56(4), 339–370. https://doi.org/10.1177/00472816261429907</i></h2>
+    <p style="color: #ffffff;">In short, William’s study talks about how when an AI is tasked to do something and cannot 
+verify its work, it will then confidently make-up verification and will show politeness instead of 
+credibility. As a result, in order for the AI to make-up for its mistake, it will project emotions so 
+it seems more responsive and to trap the user. This study is relevant to my topic because it 
+focuses on the rhetorical strategies that AI lacks and it also revisists the original problem that 
+rhetoric has already been addressed.</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Critical java vulnerability requires immediate patching | CISA. (2026, November 17). Cybersecurity and Infrastructure Security Agency CISA. https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching</i></h2>
+    <p style="color: #ffffff;">In summary, CISA releases many security advisories per day, and it can be a variety of security advisories. In this particular security advisory, it talks about how there was a memory vulnerability and how it affects the base64 decoder. Furthermore, it also goes into detail for what actions organizations need to take. This security advisory is relevant to my topic because it gives a prime example of what rhetorical strategies are used in an actual security advisory.</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>u/ComprehensiveBad1142. (2026, May 7). Shinyhunters and Canvas [Online forum post]. Reddit. https://www.reddit.com/r/cybersecurity/comments/1t6izkq/shinyhunters_and_canvas</i></h2>
+    <p style="color: #ffffff;">In short, this is a reddit post where a user asks for more information about the ShinyHunters and where to get live updates. There are many comments that show their reactions to this comment and to the ransomware attack. This reddit post is relevant to my topic because it shows whether or not users actually look at the security advisories, and if they actually trust them.</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Federal Student Aid. (2026). Technology security alert – ongoing cybersecurity incident involving the canvas learning management system (updated may 29, 2026) | knowledge center. Ed.Gov. https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-05-12/technology-security-alert-ongoing-cybersecurity-incident-involving-canvas-learning-management-system-updated-may-29-2026</i></h2>
+    <p style="color: #ffffff;">In short, this article is from the Federal Student Aid and is another security advisory that is used for my real-life example of my website. This article talks about the cyberattack that occurred in May 2026, where ShinyHunters defaced the Canvas login and demanded a ransom. This is relevant to my topic because it connects to the reddit post and it is another example of an actual security advisory, and one that has more details.
+</p>
+     <hr>
+    <h2 style="color:#ffffff;"><i>Security incident update & FAQs. (2026). Instructure. https://www.instructure.com/incident_update</i></h2>
+    <p style="color: #ffffff;">This article gives frequent updates and answers to frequently asked questions about the cyberattack that occurred back in May 2026. This is relevant to my topic because it provides a real-world example of how a security advisory is structured for different audiences, and seeing what rhetorical strategies are used in each section.
+</p>
+    <hr>
+    <h2 style="color:#ffffff;"><i>Singh, N. (2021, August 16). 20 Web design principles to follow. Canva. Learn. https://www.canva.com/learn/20-web-design-principles-follow/</i></h2>
+    <p style="color: #ffffff;">In short, this article talks about the top 20 web design principles for making your website look clean and appealing to your audience. One example is maintaining a visual hierarchy, which is something that I ended up doing for the design of my website. This article is relevant to my topic because effective technical communication relies on clear presentation, similar to a security advisory, so the user can scan for relevant information.</p>
+    </div>
+</body>
+</html>

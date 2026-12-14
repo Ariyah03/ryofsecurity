@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url("static/wiggly.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #e2e8f0;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .research-box {
+            max-width: 1240px;
+            margin: 110px auto 50px auto;
+            background-color: rgba(10, 15, 30, 0.581);
+            backdrop-filter: blur(10px);
+            padding: 48px 52px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 2.75rem;
+            text-align: center;
+            margin: 0 0 16px 0;
+            letter-spacing: -0.5px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            margin-bottom: 36px;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .theme-card {
+            background-color: rgba(15, 23, 42, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 3px solid rgba(155, 240, 219, 0.75);
+            border-radius: 12px;
+            padding: 28px 32px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+        }
+
+        .theme-card h3 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin: 0 0 16px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            letter-spacing: 0.2px;
+        }
+
+        .theme-card p {
+            color: #e2e8f0;
+            text-align: left;
+            font-size: 1.03rem;
+            line-height: 1.8;
+            margin: 0;
+            max-width: 62ch;
+        }
+
+        @media (max-width: 900px) {
+            .two-columns {
+                grid-template-columns: 1fr;
+            }
+            .research-box {
+                padding: 32px 24px;
+                margin: 90px 16px 24px 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research"class=active>Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="/Glossary">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+    <div class="research-box">
+        <h1>Research Inquiry</h1>
+        <h2><i>What rhetorical strategies do real-time security advisories use that effectively rebuild user-trust, without removing accountability?</i></h2>
+        <hr>
+
+        <div class="two-columns">
+            <div class="theme-card">
+                <h3>Complexity Into Actionable Guidance</h3>
+                <p>High-stakes security advisories require technical communication skills to translate technical threats into clear, credible, and actionable guidance. In <i>Introduction to special issue: Technical communication in/against security logics</i>, Morris believes that giving guidance is not just a one-time thing, but something users will come back to as conditions shift. In <i>Rhetorics of authenticity: Ethics, ethos and artificial intelligence</i>, Deptula expands this idea by connecting actionable guidance to phronesis and contextually bound factual reality. This means that instructions only work when they match what is true and practical. In <i>Exploring artificial intelligence tool use in a nonprofit workplace</i>, Hillen addresses the dangers of broad guidance, emphasizing that local guidance is necessary. To solve this, Williams’s research <i>Canon to code: Rhetorical rulemaking for generative AI content audits and governance</i>, outlines rhetorical moves to translate complex information: define and keep wording clear. Thus, translating complexity into actionable guidance is essential before a security advisory can use other rhetorical strategies.</p>
+            </div>
+
+            <div class="theme-card">
+                <h3>Genuine Human Ownership</h3>
+                <p>Establishing ethos requires genuine human ownership over performative empathy. Morris argues risk and crisis communication will not be effective if the company chooses system efficiency over the safety of people, while Williams shows how Artificial Intelligence (AI) replaces correction with emotional performance. Deptula and Hillen push back on relying on automated messages during crisis: Deptula argues that using plain language lacks authenticity, while Hillen shows that removing human social presence makes mediation feel detached. To counter this argument, Getto insists that human experts remain in the fact-verifying process. Lastly, CISA models human ownership by adopting an urgent tone while giving instructions to ensure proper cyber hygiene. In the end, technical writers need genuine human ownership over performative empathy and automated responses to prevent misinformation. Furthermore, having an urgent tone while establishing credibility is essential to persuading the user to take proper action.</p>
+            </div>
+
+            <div class="theme-card">
+                <h3>Establishing Accountability Ethos</h3>
+                <p>Organizations cannot rely on persuasive language to rebuild user trust; they must establish accountability ethos. Hillen suggests that during mediation one way for a client to trust a mediator is to convey ethos. Deptula complicates this idea by highlighting that there is a conflict between persuading a specific audience through persuasive language versus relying on verifiable facts to persuade a specific audience. While Morris establishes that institutions must take accountability, Williams argues that ethos is not a rhetorical fix, but a governance problem. In <i>How to write with GenAI: A framework for using generative AI to automate writing tasks in technical communication</i>, Getto found trustworthy communication stems from verifying facts through human brainstorming and drafting. In <i>Critical Java vulnerability requires immediate patching</i>, the Cybersecurity and Infrastructure Security Agency (CISA) exemplifies this by sharing the affected component and the exact vulnerability. To rebuild user trust, technical writers must convey ethos by involving humans in the fact-verification process.</p>
+            </div>
+
+            <div class="theme-card">
+                <h3>Transparency & Precision</h3>
+                <p>Effective security advisories require the writer to be able to balance transparency and precision. Morris establishes the core challenge of this theme: absolute 100% precision is impossible in real-time because there is an aspect of reality that cannot be captured. To resolve this, Deptula argues that writers must balance “logos of organizations” (technical precision) and “pathos of the reader” (transparency). Williams offers an alternative approach where advisories must dial up specificity for responders while keeping clarity when coordinating public action. On the other hand, Getto highlights the importance of being able to distinguish what is accurate and inaccurate, emphasizing that verifiable facts are essential. CISA demonstrates this balance by maintaining technical exactness while remaining transparent about uncertainties. Ultimately, technical writers need strong <a style="color: #e2e8f0;" href="/Glossary" Title="Will Take You To The Glossary">logos</a> to deliver accurate and straightforward information, a high ethos to establish verifiable information and organizational credibility, and a careful amount of pathos so they still sound human. With all of those combined, then they can effectively rebuild user trust, without threatening technical accountability.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

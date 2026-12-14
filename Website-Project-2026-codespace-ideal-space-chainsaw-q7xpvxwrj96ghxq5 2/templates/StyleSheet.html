@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+<style>
+        body { 
+            background-image: url("static/yerp.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .research-box {
+            max-width: 2000px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.923);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #f0ffff;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet"class="active">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="/Glossary">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+    <body>
+    <h1 style="color: #ffffff;" positon="relative"><b>Why This Style?</b></h1>
+    <p style="color: #ffffff;">Hover Your Mouse Over Each Card to See the Back!</p>
+    </body>
+<div class="card-row">
+ 
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3 style="padding:75px;">Color Choices</h3>
+      </div>
+      <div class="flip-card-back">
+        <p>I have decided to go for a dark blue, bright teal, and white color scheme for the entire website. I made sure that these colors contrast one another, so it is visually appealing for the readers. In addition, I also made sure the backgrounds had a similar or same color scheme, which the image itself needed to be clear and not blurry. This is important to my website because it is soft on the eye's of the reader and won't make them squint.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3 style="padding:75px;">Formatting</h3>
+      </div>
+      <div class="flip-card-back">
+        <p>Heading 1s are bolded for emphasis of the title and what the main idea of the section is that the reader will be reading. Next, heading 2s are italicized because they introduce supporting subtopics or extra information the reader will need to interact with a certain website page. These are important to my website because I would like the reader to be able to scan the website page effortlessly and see how ideas connect.
+</p>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3 style="padding:75px;">Tab Color Changes</h3>
+      </div>
+      <div class="flip-card-back">
+        <p>A small, yet, important detail I have decided to add is when you switch tabs using the navigation bar at the top of the screen, it will highlight the tab you are currently on. If you are in the ‘research’ tab, that tab will be teal with white text, while the other tabs will be dark blue with white text. In addition, I have also included that when the user hovers their mouse cursor over the tabs, it will highlight the tab your mouse cursor is over. These are important to my website because it gives the user clear visual feedback about the tab they are on and what tab they are about to select.
+</p>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3 style="padding:75px;">Layouts & Containers</h3>
+      </div>
+      <div class="flip-card-back">
+        <p>The main content card, which is called a research box, was added to highlight the main body of text. In addition, the research box also has an opacity of 20%, allowing the reader to see the background of the web page, but also making the text eligible enough to read. Furthermore, there is a navigation bar at the very top of the screen, allowing the reader to navigate the webpages efficiently. These are both important to my website because it allows the reader to easily navigate between webpages and ensure that the reader can understand the information being presented.
+</p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="flip-card">
+    <div class="flip-card-inner">
+      <div class="flip-card-front">
+        <h3 style="padding: 75px;">Tone Of Voice</h3>
+      </div>
+      <div class="flip-card-back">
+        <p>Throughout the paragraphs, I consistently made sure to keep it informative, yet approachable tone of voice because I wanted the reader to easily understand complex cybersecurity concepts. These are both important to my website because the tone of voice dictates how easily the reader will trust my analysis and understand the material they are reading.
+</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 5px;
+  max-width: 1500px;
+  margin: 0 auto;
+  background-color: rgba(10, 15, 30, 0.3);
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.flip-card {
+  background-color: transparent;
+  width: 290px; 
+  height: 330px;
+  perspective: 1000px; 
+}
+
+.flip-card-inner {
+  position: center;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  border: 1px solid #000000; 
+}
+
+.flip-card-front {
+  background-color: #0a0f1e;
+  color: rgb(255, 255, 255);
+  position: center;
+}
+
+.flip-card-back {
+  background-color: #0a0f1e;
+  color: rgba(155, 240, 219, 0.835);
+  transform: rotateY(180deg);
+  position: center;
+  text-align: center;
+  padding: 1px;
+}
+</style>

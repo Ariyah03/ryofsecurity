@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        body { 
+            background-image: url("static/cube.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+ 
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        
+        .research-box {
+            max-width: 1000px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.923);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #e2e8f0;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+.did-you-know {
+  float: right;             
+  width: 250px;              
+  margin: 0 0 15px 20px;     
+  padding: 15px;     
+  border-left: 4px solid #ffffff;    
+  border-radius: 4px;     
+  background-color: rgba(10, 15, 30, 0.85) 
+}
+
+.did-you-know h4 {
+  margin-top: 0;
+  color: #000000;
+}
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/" class="active">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="/Glossary">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+    <div class="research-box">
+        
+        <h1>Homepage</h1>
+        <h2 style="color: #ffffff;"><i>The Overview</i></h2>
+        <div class="container">
+
+        <div class="content-area">
+            <aside class="did-you-know">
+                <h3 style="color: #ffffff;"><i>Did You Know?</i></h3>
+                <p style="color: #f0ffff;">A hacker group by the name of Shinyhunters actually skips encrypting files like traditional ransomware, and instead steals massive corporate databases through compromised cloud apps.</p>
+                </aside>
+                </div>
+        <p>
+            My website is exploring technology in technical communication. Technology plays a huge role in technical communication and has a variety of forms whether that be the use of websites to communicate information or utilizing Artificial Intelligence (AI) to provide service for customers when humans are not available. However, I am most interested in this particular topic because this gives me a chance to connect my major, cybersecurity, to this project, which is what also made me excited to research this topic. More specifically, I would like to know the <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">rhetorical strategies</a> that are used in real-time <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">security advisories</a> that effectively rebuilds user trust, without threatening technical accountability. To put it simply, when a cyberattack occurs, I would like to know how technical communicators use rhetorical strategies like <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">ethos</a> and <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">pathos</a>, that reassure users during active status page updates. 
+        </p>
+
+        <p>
+            What makes this topic valuable is data breaches and other cyberattacks affect almost everyone that uses the internet. For future technical communicators and writers, it is important to know how to communicate and write effectively during a crisis to keep users informed and maintain user trust. When an attack happens, users will often stress out about whether their personal data is safe, and confusing technical jargon will only make the situation worse. In order to counteract this, writers have to bridge the gap between complex details and plain, honest updates that the users can understand.
+        </p>
+
+        <p>
+            To explore this research further, at the top of the screen there is a navigation bar. In the research synthesis section, it will answer the research question. In the real world example page, it will talk about the ShinyHunters cyberattack. For the rest, they cover a different part of the project, including style, reflection, and the bibliography.
+        </p>
+        <aside class="sidenote">
+   <style>
+     .sidenote {
+       float: center;
+       position: sticky;
+       font-size: 0.9em;
+       color:#ffffff;
+       border-top: 4px solid rgb(255, 255, 255); padding: 10px; }
+          </style>
+   <strong>Side Note:</strong> Underlined words are links to the glossary, which will provide definitions for technical terms used in this project.
+  </aside>
+</div>
+    </div>
+    
+
+</body>
+</html>
+
+ 

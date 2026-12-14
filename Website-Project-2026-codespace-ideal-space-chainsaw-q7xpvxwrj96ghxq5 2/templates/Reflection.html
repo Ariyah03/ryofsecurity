@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+<style>
+        body { 
+            background-image: url("static/blue.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .nav-links a.log-btn {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        .research-box {
+            max-width: 1200px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.923);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #e2e8f0;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection" class="active">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="/Glossary">Glossary</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+
+<body>
+    <div class="research-box">
+    <h1>Reflection</h1>
+    <h2 style="color:#ffffff"><i>The Beginning & Conflict</i></h2>
+    <p>The second I learned that we were going to be creating a website, I immediately had one goal: code it because I wanted a challenge, and I started coding from the beginning on this project. Going into this project, I was very unsure where to start off with my resources and themes; however, coming up with the actual research question was easy. Although it was difficult, I approached this project by reading all of my sources and then coming up with brief themes. Unfortunately, during that process, I learned that three out of four themes did not correlate to my research question at all, but rather correlated more with AI. Since my research question has no AI involved, I had to redo, basically, my entire research matrix from scratch, and this is how I demonstrated my technical communication skills by recognizing information that did not match mid-project and reconstructing my information while actively coding. 
+</p>
+<h2 style="color:#ffffff"><i>I Learned...</i></h2>
+<p>While finding quotes that explain my themes, I realized that my themes actually answer my research question. You have to start off with being able to translate complexity to actionable guidance, then establishing ethos and making sure humans are involved in the process of verifying facts, and then balancing how precise and transparent the information is. I find it interesting how those are steps to making a security advisory that effectively rebuilds user trust, without threatening technical accountability. Furthermore, I learned that having ethos and pathos plays an essential role in a security advisory because it supports those steps in becoming genuinely helpful. Lastly, I also learned that AI will only be beneficial in technical communication if humans are involved because, proven from many other researchers, AI is not authentic, incorrectly verifies information, and lacks the human accountability to rebuild user trust.
+</p>
+<h2 style="color:#ffffff"><i>AI & Wrap-Up</i></h2>
+<p>Besides trying to answer my research question, there were many other aspects of technical communication and technology that I learned. With the sources that I have chosen, the majority researched about AI, which was the closest thing I could get to answering my research question. Because a lot of my sources go into detail about the role and effect of AI in technical communication, I have also learned that if AI generated security advisories, it would threaten trust and technical accountability, unless human experts stay in control. Another interesting fact that I learned from another’s research is that AI has a containment strategy where they replace correctness for emotions in order to seem responsive. With that being said, I would love to learn more about how AI has such an impact on technical communication and in cybersecurity. Ultimately, this entire project will contribute a lot to my future major, cybersecurity, because it really helped me understand how a security advisory works and how they can be the most effective. In addition, people will not find out information from a security advisory, but will find out information often through social media instead, which shows me how important it is to communicate security advisories where users actually look.
+</p>
+    </div>
+</body>
+</html>
