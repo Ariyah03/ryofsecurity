@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
     <style>
         body { 
-            background-image: url("static/cube.jpg");
+            background-image: url("{{ url_for('static', filename='cube.jpg') }}");
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
@@ -99,14 +99,6 @@
             margin-bottom: 20px;
         }
 
-        h1 {
-            color: #ffffff;
-            font-size: 48px;
-            text-align: center;
-            margin-top: 0;
-            margin-bottom: 28px;
-        }
-
 .did-you-know {
   float: right;             
   width: 250px;              
@@ -127,15 +119,15 @@
 <body>
 
     <nav class="navbar">
-        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <a href="{{ url_for('home') }}" class="nav-brand">Cybersecurity & Tech Comm</a>
         <div class="nav-links">
-            <a href="/" class="active">Home</a>
-            <a href="/Research">Research</a>
-            <a href="/RealWorld">Real World</a>
-            <a href="/StyleSheet">Why This Style?</a>
-            <a href="/Reflection">Reflection</a>
-            <a href="/Bibliography">Bibliography</a>
-            <a href="/Glossary">Glossary</a>
+            <a href="{{ url_for('home') }}" class="active">Home</a>
+            <a href="{{ url_for('research') }}">Research</a>
+            <a href="{{ url_for('realworld') }}">Real World</a>
+            <a href="{{ url_for('stylesheet') }}">Why This Style?</a>
+            <a href="{{ url_for('reflection') }}">Reflection</a>
+            <a href="{{ url_for('bibliography') }}">Bibliography</a>
+            <a href="{{ url_for('glossary') }}">Glossary</a>
             <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
         </div>
     </nav>
@@ -153,7 +145,7 @@
                 </aside>
                 </div>
         <p>
-            My website is exploring technology in technical communication. Technology plays a huge role in technical communication and has a variety of forms whether that be the use of websites to communicate information or utilizing Artificial Intelligence (AI) to provide service for customers when humans are not available. However, I am most interested in this particular topic because this gives me a chance to connect my major, cybersecurity, to this project, which is what also made me excited to research this topic. More specifically, I would like to know the <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">rhetorical strategies</a> that are used in real-time <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">security advisories</a> that effectively rebuilds user trust, without threatening technical accountability. To put it simply, when a cyberattack occurs, I would like to know how technical communicators use rhetorical strategies like <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">ethos</a> and <a style="color: #e2e8f0;" href="/Glossary" title="Will Take You To The Glossary">pathos</a>, that reassure users during active status page updates. 
+            My website is exploring technology in technical communication. Technology plays a huge role in technical communication and has a variety of forms whether that be the use of websites to communicate information or utilizing Artificial Intelligence (AI) to provide service for customers when humans are not available. However, I am most interested in this particular topic because this gives me a chance to connect my major, cybersecurity, to this project, which is what also made me excited to research this topic. More specifically, I would like to know the <a style="color: #e2e8f0;" href="{{ url_for('glossary') }}" title="Will Take You To The Glossary">rhetorical strategies</a> that are used in real-time <a style="color: #e2e8f0;" href="{{ url_for('glossary') }}" title="Will Take You To The Glossary">security advisories</a> that effectively rebuilds user trust, without threatening technical accountability. To put it simply, when a cyberattack occurs, I would like to know how technical communicators use rhetorical strategies like <a style="color: #e2e8f0;" href="{{ url_for('glossary') }}" title="Will Take You To The Glossary">ethos</a> and <a style="color: #e2e8f0;" href="{{ url_for('glossary') }}" title="Will Take You To The Glossary">pathos</a>, that reassure users during active status page updates. 
         </p>
 
         <p>
@@ -172,13 +164,4 @@
        color:#ffffff;
        border-top: 4px solid rgb(255, 255, 255); padding: 10px; }
           </style>
-   <strong>Side Note:</strong> Underlined words are links to the glossary, which will provide definitions for technical terms used in this project.
-  </aside>
-</div>
-    </div>
-    
-
-</body>
-</html>
-
- 
+   <strong>Side Note:</strong> Underlined words are links to the glossary, which will provide definitions for technical terms used
