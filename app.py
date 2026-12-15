@@ -34,7 +34,7 @@ def reflection():
 
 @app.route("/Bibliography.html")
 def bibliography():
-    return render_template("Bibliography.html")
+    return render_template("BibliographyV2.html")
 
 
 @app.route("/StyleSheet.html")
